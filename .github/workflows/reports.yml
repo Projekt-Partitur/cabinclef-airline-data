@@ -1,0 +1,37 @@
+# Error reports: reply when one is opened, and close it once the airline's page has been read again
+# (the data in this repository then shows a later "checked" date). Nothing from a report's text is
+# ever run or passed on; the script reads only the airline chosen in the form.
+name: Reports
+on:
+  issues:
+    types: [opened]
+  push:
+    branches: [main]
+    paths: [airlines.json]
+  schedule:
+    - cron: "20 7 * * *"   # daily, 07:20 UTC
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: reports-${{ github.event.issue.number || 'close' }}
+jobs:
+  reports:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      ISSUE: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Reply to a new report
+        if: github.event_name == 'issues' && contains(github.event.issue.labels.*.name, 'report')
+        run: node .github/scripts/reports.mjs welcome "$ISSUE"
+      - name: Close reports that have been checked
+        if: github.event_name != 'issues'
+        run: node .github/scripts/reports.mjs close

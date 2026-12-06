@@ -54,8 +54,7 @@ The answer kinds:
 | `check` | Not accepted in the cabin |
 | `ask` | The policy is unclear: ask the airline before you book |
 
-`verdicts.csv` has the columns `airline_id`, `airline`, `code`, `region`, `instrument`, `verdict`,
-`verdict_label`, `text`, `sells_instrument_seat`, `source_url`, `checked`, `changed`.
+`verdicts.csv` has the columns `airline_id`, `airline`, `code`, `region`, `instrument`, `verdict`, `verdict_label`, `text`, `sells_instrument_seat`, `source_url`, `checked`, `changed`.
 
 ## Where the data comes from
 
@@ -66,8 +65,10 @@ says so (`ask`) instead of guessing.
 
 ## How it is checked and updated
 
-- An automated check reads several airline policy pages every day and flags any difference from
-  this data. A person reviews each difference before anything is changed.
+- An automated check reads several airline policy pages every day and compares them with this
+  data. A difference read on the airline's own page is corrected after a second read; anything
+  less certain waits for a person.
+- An error report (see below) puts that airline at the front of the queue for a fresh read.
 - Every airline is re-read in full at least once a quarter.
 - `checked` moves forward each time an entry is confirmed. `changed` moves only when the rules or
   answers really change, so you can tell a re-confirmation from a new rule.
@@ -90,13 +91,12 @@ to identify them. The CabinClef name and logo are not part of the licence.
 
 ## Report an error
 
-If an entry is wrong or out of date, please tell us and include a link to the airline page that
-shows the current rule:
+If an entry is wrong or out of date, please [open a report](https://github.com/Projekt-Partitur/cabinclef-airline-data/issues/new?template=report.yml).
+The form asks for the airline and a link to the airline page that shows the current rule. You can
+also write to hello@cabinclef.com.
 
-- open an issue in this repository, or
-- write to hello@cabinclef.com.
-
-We check every report against the airline's own page before changing the data.
+A report sends that airline's page for a fresh read, usually within a day. We change the data only
+after checking the airline's own page, and the report is closed with the result.
 
 ## Disclaimer
 

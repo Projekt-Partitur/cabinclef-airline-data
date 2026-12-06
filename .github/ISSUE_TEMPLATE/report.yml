@@ -1,0 +1,136 @@
+# Written by the export in the CabinClef project. Do not edit here: the next update replaces it.
+name: Report an error
+description: An entry is wrong or out of date
+title: "Report: "
+labels: [report]
+body:
+  - type: dropdown
+    id: airline
+    attributes:
+      label: Airline
+      options:
+        - "Aegean Airlines [aegean]"
+        - "Aer Lingus [aer-lingus]"
+        - "Aeroflot [aeroflot]"
+        - "Aerolíneas Argentinas [aerolineas-argentinas]"
+        - "Aeromexico [aeromexico]"
+        - "Air Algérie [air-algerie]"
+        - "Air Astana [air-astana]"
+        - "Air Canada [air-canada]"
+        - "Air Caraïbes [air-caraibes]"
+        - "Air China [air-china]"
+        - "Air Dolomiti [air-dolomiti]"
+        - "Air Europa [air-europa]"
+        - "Air France [air-france]"
+        - "Air India [air-india]"
+        - "Air Macau [air-macau]"
+        - "Air New Zealand [air-new-zealand]"
+        - "Air Transat [air-transat]"
+        - "AirAsia [airasia]"
+        - "airBaltic [airbaltic]"
+        - "Airlink [airlink]"
+        - "Alaska [alaska]"
+        - "American [american]"
+        - "ANA [ana]"
+        - "ASKY Airlines [asky]"
+        - "Austrian Airlines [austrian]"
+        - "Avianca [avianca]"
+        - "Azul [azul]"
+        - "Bangkok Airways [bangkok-airways]"
+        - "Belavia [belavia]"
+        - "British Airways [british-airways]"
+        - "Brussels Airlines [brussels-airlines]"
+        - "Bulgaria Air [bulgaria-air]"
+        - "Caribbean Airlines [caribbean-airlines]"
+        - "Cathay Pacific [cathay]"
+        - "Cebu Pacific [cebu-pacific]"
+        - "China Airlines [china-airlines]"
+        - "China Eastern [china-eastern]"
+        - "China Southern [china-southern]"
+        - "Corsair [corsair]"
+        - "Croatia Airlines [croatia-airlines]"
+        - "Delta [delta]"
+        - "easyJet [easyjet]"
+        - "Edelweiss Air [edelweiss]"
+        - "EgyptAir [egyptair]"
+        - "El Al [el-al]"
+        - "Emirates [emirates]"
+        - "Ethiopian Airlines [ethiopian]"
+        - "Etihad Airways [etihad]"
+        - "Eurowings [eurowings]"
+        - "EVA Air [eva]"
+        - "Finnair [finnair]"
+        - "Flair [flair]"
+        - "flydubai [flydubai]"
+        - "Frontier [frontier]"
+        - "Garuda Indonesia [garuda-indonesia]"
+        - "GOL [gol]"
+        - "Hainan Airlines [hainan-airlines]"
+        - "Hawaiian [hawaiian]"
+        - "HK Express [hk-express]"
+        - "Hong Kong Airlines [hong-kong-airlines]"
+        - "Iberia [iberia]"
+        - "Icelandair [icelandair]"
+        - "IndiGo [indigo]"
+        - "ITA Airways [ita-airways]"
+        - "Japan Airlines [jal]"
+        - "Jet2 [jet2]"
+        - "JetBlue [jetblue]"
+        - "Jetstar [jetstar]"
+        - "Kenya Airways [kenya-airways]"
+        - "KLM [klm]"
+        - "Korean Air [korean-air]"
+        - "Kuwait Airways [kuwait-airways]"
+        - "LATAM Airlines [latam]"
+        - "LOT [lot]"
+        - "Lufthansa [lufthansa]"
+        - "Luxair [luxair]"
+        - "Malaysia Airlines [malaysia-airlines]"
+        - "Norwegian [norwegian]"
+        - "Olympic Air [olympic-air]"
+        - "Oman Air [oman-air]"
+        - "Peach [peach]"
+        - "Pegasus [pegasus]"
+        - "Philippine Airlines [philippine-airlines]"
+        - "Porter [porter]"
+        - "Qantas [qantas]"
+        - "Qatar Airways [qatar]"
+        - "Royal Jordanian [royal-jordanian]"
+        - "Ryanair [ryanair]"
+        - "SAS [sas]"
+        - "Scoot [scoot]"
+        - "Singapore Airlines [singapore]"
+        - "South African Airways [south-african-airways]"
+        - "Southwest [southwest]"
+        - "Starlux [starlux]"
+        - "SWISS [swiss]"
+        - "TAAG Angola Airlines [taag]"
+        - "TAP [tap]"
+        - "Thai Airways [thai-airways]"
+        - "Transavia [transavia]"
+        - "Turkish Airlines [turkish]"
+        - "United [united]"
+        - "VietJet Air [vietjet]"
+        - "Vietnam Airlines [vietnam-airlines]"
+        - "Virgin Atlantic [virgin-atlantic]"
+        - "Virgin Australia [virgin-australia]"
+        - "Volaris [volaris]"
+        - "Vueling [vueling]"
+        - "WestJet [westjet]"
+        - "Wizz Air [wizz]"
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the airline's page
+      description: The page on the airline's own website that shows the current rule.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong?
+      description: For example which instrument, and what the airline's page says now.
+    validations:
+      required: true
