@@ -6,7 +6,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "CabinClef (https://cabinclef.com), CC BY 4.0",
   "schemaVersion": 2,
-  "lastChecked": "2026-12-04",
+  "lastChecked": "2026-12-06",
   "regions": [
     {
       "id": "na",
@@ -375,7 +375,7 @@
         "label": "aircanada.com › Baggage › Special items",
         "url": "https://www.aircanada.com/ca/en/aco/home/plan/baggage/special-items.html"
       },
-      "checked": "2026-11-10",
+      "checked": "2026-12-06",
       "changed": "2026-11-10",
       "rules": [
         "Instruments count toward your carry-on allowance as a personal or standard item.",
@@ -1345,13 +1345,13 @@
         "label": "britishairways.com › Baggage essentials › Musical instruments",
         "url": "https://www.britishairways.com/content/information/baggage-essentials/musical-instruments"
       },
-      "checked": "2026-11-10",
-      "changed": "2026-11-10",
+      "checked": "2026-12-06",
+      "changed": "2026-12-06",
       "rules": [
         "Violins, violas and small wind instruments travel in the cabin if the case fits within 80 × 45 × 25 cm. It counts toward your hand baggage allowance.",
         "Instruments between 80 and 140 cm are not allowed as hand baggage. They go in the hold or in an extra seat, if within 140 × 46 × 46 cm.",
-        "Guitars cannot be hand baggage.",
-        "Book the extra seat at least 48 hours ahead, by phone or travel agent. It must be a window seat next to you, in Economy or Premium Economy.",
+        "Guitars cannot be hand baggage in Economy or Premium Economy. In Club World or First, BA may accept a guitar in place of your larger cabin bag on some direct long-haul journeys that do not include connections to short-haul flights. This is not guaranteed and depends on cabin space on the day.",
+        "Book the extra seat at least 48 hours before your flight, by phone or travel agent. It must be a window seat next to you, in Economy or Premium Economy.",
         "Hold instruments need a hard case. Over 23 kg may be charged; 45 kg is the maximum."
       ],
       "verdicts": {
@@ -1365,7 +1365,7 @@
         },
         "guitar": {
           "kind": "seat",
-          "text": "Guitars are not accepted as hand baggage. Book a window seat for it by phone at least 48 hours ahead."
+          "text": "Guitars are not accepted as hand baggage in Economy or Premium Economy. Book a window seat for it by phone at least 48 hours ahead. In Club World or First on direct long-haul routes, BA may accept a guitar in place of your larger cabin bag, but this is not guaranteed."
         },
         "cello": {
           "kind": "seat",
@@ -1567,7 +1567,7 @@
         "label": "help.cebupacificair.com › CEB Special Baggage",
         "url": "https://help.cebupacificair.com/article/ceb-special-baggage-143767"
       },
-      "checked": "2026-11-12",
+      "checked": "2026-12-06",
       "changed": "2026-11-12",
       "rules": [
         "An instrument can be hand-carried if it fits 56 × 36 × 23 cm. It counts toward the 7 kg hand-carry allowance.",
@@ -1836,7 +1836,7 @@
         "label": "delta.com › Baggage › Musical instruments",
         "url": "https://www.delta.com/us/en/baggage/special-items/musical-instruments"
       },
-      "checked": "2026-11-10",
+      "checked": "2026-12-06",
       "changed": "2026-11-10",
       "rules": [
         "Guitars and smaller instruments such as violins or flutes are accepted as your free carry-on item on Delta and Delta Connection flights.",
