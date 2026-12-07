@@ -6,7 +6,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "CabinClef (https://cabinclef.com), CC BY 4.0",
   "schemaVersion": 2,
-  "lastChecked": "2026-12-06",
+  "lastChecked": "2026-12-07",
   "regions": [
     {
       "id": "na",
@@ -771,37 +771,37 @@
       "code": "TS",
       "region": "na",
       "lowCost": false,
-      "sellsInstrumentSeat": "No",
+      "sellsInstrumentSeat": "Yes",
       "source": {
         "label": "airtransat.com › General information on baggage",
         "url": "https://www.airtransat.com/en-CA/general-information/general-information-baggage"
       },
-      "checked": "2026-11-10",
-      "changed": "2026-11-10",
+      "checked": "2026-12-07",
+      "changed": "2026-12-07",
       "rules": [
         "An instrument may replace your regular carry-on bag when a carry-on is included in the reservation.",
         "It must fit within 23 × 40 × 55 cm including the case, and be stored in the overhead bin.",
         "Instruments over the carry-on size, weight or allowance must be checked.",
-        "Buying a seat for an instrument is not offered on Air Transat flights.",
+        "An instrument can occupy a purchased seat if it does not exceed 135 × 60 cm.",
         "A checked instrument can weigh up to 23 kg and counts toward your checked allowance. Excess and oversize charges may apply. A hard case is advised.",
         "Single pieces over 32 kg go through the cargo department."
       ],
       "verdicts": {
         "violin": {
-          "kind": "check",
-          "text": "The written limit is 55 cm long, shorter than a violin or viola case, and no seat can be bought. By the written rule it is not allowed in the cabin. Call Air Transat before booking, or choose another airline."
+          "kind": "ask",
+          "text": "The written limit is 55 cm long, shorter than a violin or viola case. An extra seat can be purchased for instruments not exceeding 135 × 60 cm. Call Air Transat before booking to confirm."
         },
         "viola": {
-          "kind": "check",
-          "text": "The written limit is 55 cm long, shorter than a violin or viola case, and no seat can be bought. By the written rule it is not allowed in the cabin. Call Air Transat before booking, or choose another airline."
+          "kind": "ask",
+          "text": "The written limit is 55 cm long, shorter than a violin or viola case. An extra seat can be purchased for instruments not exceeding 135 × 60 cm. Call Air Transat before booking to confirm."
         },
         "guitar": {
-          "kind": "check",
-          "text": "Over the carry-on size limit and no seat can be bought, so a guitar cannot fly in the cabin. Choose another airline."
+          "kind": "seat",
+          "text": "Over the carry-on size limit. An extra seat can be purchased for instruments not exceeding 135 × 60 cm. Most guitars in a case will fit within that limit."
         },
         "cello": {
-          "kind": "check",
-          "text": "No instrument seats are sold, so a cello cannot travel in the cabin. Choose another airline."
+          "kind": "seat",
+          "text": "Too large for the overhead bin. An extra seat can be purchased for instruments not exceeding 135 × 60 cm."
         },
         "wind": {
           "kind": "ok",
