@@ -6,7 +6,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "CabinClef (https://cabinclef.com), CC BY 4.0",
   "schemaVersion": 2,
-  "lastChecked": "2026-12-08",
+  "lastChecked": "2026-12-10",
   "regions": [
     {
       "id": "na",
@@ -2272,7 +2272,7 @@
         "label": "finnair.com › FAQ › Musical instrument on board",
         "url": "https://www.finnair.com/en/frequently-asked-questions/baggage/can-i-take-a-musical-instrument-on-board-the-aircraft--1889974"
       },
-      "checked": "2026-11-12",
+      "checked": "2026-12-10",
       "changed": "2026-11-12",
       "rules": [
         "An instrument in a hard case up to 125 cm in total (width + length + height) travels as carry-on if it fits the bin or under the seat.",
@@ -2974,7 +2974,7 @@
         "label": "jetblue.com › Help › Musical instruments and other special items",
         "url": "https://www.jetblue.com/help/musical-instruments-and-other-special-items"
       },
-      "checked": "2026-11-10",
+      "checked": "2026-12-10",
       "changed": "2026-11-10",
       "rules": [
         "An instrument is allowed in place of one carry-on item if it can be stowed under the seat or in an overhead bin.",
@@ -3629,7 +3629,7 @@
         "label": "flypgs.com › Useful Info › Extra Services Price Table",
         "url": "https://www.flypgs.com/en/useful-info/other-info/extra-services-price-table"
       },
-      "checked": "2026-12-02",
+      "checked": "2026-12-10",
       "changed": "2026-12-02",
       "rules": [
         "An instrument within the cabin baggage size of 55 × 40 × 23 cm can be carried in the cabin if a Special Service fee is paid at check-in: 65 EUR on international flights, charged for each flight.",
@@ -4768,7 +4768,7 @@
         "label": "westjet.com › Baggage › Musical instruments",
         "url": "https://www.westjet.com/en-bz/baggage/musical-instruments"
       },
-      "checked": "2026-11-10",
+      "checked": "2026-12-09",
       "changed": "2026-11-10",
       "rules": [
         "An instrument that fits the overhead bin or under the seat is your carry-on bag, and you may bring one personal item as well.",
