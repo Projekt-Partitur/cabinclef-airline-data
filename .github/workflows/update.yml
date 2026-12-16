@@ -1,0 +1,29 @@
+# Keeps the dataset in step with cabinclef.com: once a day it fetches the four published files and commits what
+# changed. It runs here, in the public repository, where GitHub's standard runners are free.
+name: Update
+on:
+  schedule:
+    - cron: "40 6 * * *"   # daily, 06:40 UTC, before Reports closes what has been checked
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Fetch, compare and write the files
+        run: node .github/scripts/update.mjs | tee "$RUNNER_TEMP/summary"
+        shell: bash   # with pipefail, so a refused update fails the job
+      - name: Commit what changed
+        run: |
+          git add airlines.json verdicts.csv README.md .github/ISSUE_TEMPLATE/report.yml
+          if git diff --cached --quiet; then echo "Already up to date."; exit 0; fi
+          git -c user.name="CabinClef" -c user.email="hello@cabinclef.com" commit -m "Update: $(cat "$RUNNER_TEMP/summary")"
+          git push
