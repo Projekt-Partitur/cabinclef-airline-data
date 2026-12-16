@@ -6,7 +6,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "CabinClef (https://cabinclef.com), CC BY 4.0",
   "schemaVersion": 2,
-  "lastChecked": "2026-12-10",
+  "lastChecked": "2026-12-16",
   "regions": [
     {
       "id": "na",
@@ -242,15 +242,18 @@
         "label": "aeromexico.com › Baggage › Special baggage › Musical Instruments",
         "url": "https://www.aeromexico.com/en-us/travel-information/baggage/special-baggage"
       },
-      "checked": "2026-12-02",
-      "changed": "2026-12-02",
+      "checked": "2026-12-16",
+      "changed": "2026-12-16",
       "rules": [
         "An instrument travels in the cabin in place of your carry-on bag if it is no more than 115 cm adding length, width and height, case included. You keep your personal item.",
         "It must be in a rigid case, in the cabin too, and acceptance is subject to available space.",
         "Its weight is your fare's carry-on allowance, 10 or 15 kg together with the personal item. The Light fare on domestic flights in Mexico includes no carry-on.",
         "Aeromexico gives a violin case 78 cm by 24 cm by 12 cm as an example that is accepted.",
         "An instrument over 115 cm in total travels as checked baggage. Aeromexico publishes no rule for an instrument on a seat.",
-        "A checked instrument must be in a rigid, padded case."
+        "A checked instrument must be in a rigid, padded case.",
+        "On fares that include a checked bag, a checked instrument can take its place, within 158 cm in total and the fare's weight limit. This does not apply on Basic fares or on US and Canada routes.",
+        "Otherwise a checked instrument pays a fee for each one-way trip: MXN 1,520 or 1,670 within Mexico, USD 170 or 185 on international trips, the higher figure in high season.",
+        "For that fee, a checked instrument may weigh up to 32 kg and measure up to 204 cm in total on single-aisle aircraft or 294 cm in total on wide-body aircraft, case included. Anything larger goes with Aeromexico Cargo. Aeromexico's document also calls these figures a maximum length; the stricter reading is given here."
       ],
       "verdicts": {
         "violin": {
@@ -514,7 +517,7 @@
       "rules": [
         "A small instrument, such as a violin, travels free in the cabin instead of a piece of hand luggage if its length, width and height total no more than 125 cm and it weighs up to 8 kg.",
         "The instrument replaces your carry-on bag (55 × 40 × 23 cm); only an instrument within the personal item size leaves room for a carry-on bag as well.",
-        "Larger instruments can travel on an extra seat, or else in the hold: on the seat up to 155 × 42 × 25 cm from the cabin floor or 110 × 42 × 50 cm from the seat, 75 kg maximum.",
+        "Larger instruments can travel on an extra seat: up to 155 × 42 × 25 cm from the cabin floor or 110 × 42 × 50 cm from the seat, 75 kg maximum. Otherwise they travel in the hold.",
         "Book the extra seat with Air Dolomiti at the same time as your own ticket. Its cost is not published.",
         "The special baggage page says instruments must always be booked in advance, no later than 48 hours before departure; the FAQ only recommends it.",
         "Economy Basic includes only a personal item, and the page does not say how the instrument rule applies on that fare.",
@@ -959,7 +962,7 @@
         "Checked instruments must be in a case designed for that instrument, up to 165 lb.",
         "Checked size limit is 150 linear inches on Alaska and Hawaiian Airlines flights 1 to 1999, and 115 on Alaska flights 2000 to 2999 and 3420 to 3499.",
         "Oversize and overweight fees apply above 62 linear inches or 50 lb.",
-        "The same page now covers Hawaiian Airlines flights."
+        "The same policy covers Hawaiian Airlines flights."
       ],
       "verdicts": {
         "violin": {
@@ -1014,7 +1017,7 @@
         },
         "guitar": {
           "kind": "space",
-          "text": "Same federal protection. Bin space at boarding decides it."
+          "text": "Protected by the federal rule if there is bin space when you board. Board early."
         },
         "cello": {
           "kind": "seat",
@@ -2335,7 +2338,7 @@
         },
         "guitar": {
           "kind": "ask",
-          "text": "Flair names guitars but its carry-on limit is 55 cm and no seat can be bought. Ask Flair before booking and bring a case you could check."
+          "text": "Flair names guitars but its carry-on limit is 55 cm and no seat can be bought. Ask Flair before booking."
         },
         "cello": {
           "kind": "check",
@@ -2582,7 +2585,7 @@
       "checked": "2026-12-04",
       "changed": "2026-12-04",
       "rules": [
-        "Hawaiian Airlines flights are now sold as Alaska Airlines flights operated as Hawaiian Airlines. They carry the AS code and follow one policy shared with Alaska.",
+        "Hawaiian Airlines flights carry Alaska's AS code and follow one policy shared with Alaska.",
         "A small instrument counts as your one carry-on bag and may exceed the standard carry-on dimensions if it can be safely accommodated in a stowage compartment in the cabin.",
         "A large instrument can travel in the cabin on a purchased seat, as cabin seat baggage, charged at 100% of the adult base fare plus 6.25% cargo tax.",
         "Cabin seat baggage cannot be booked online. Call Hawaiian Airlines or Alaska Airlines reservations as early as possible; groups of five or more need at least 24 hours' notice.",
@@ -3192,7 +3195,7 @@
         "label": "kuwaitairways.com › Baggage › Free Baggage",
         "url": "https://kuwaitairways.com/en/is/free-baggage"
       },
-      "checked": "2026-12-02",
+      "checked": "2026-12-16",
       "changed": "2026-12-02",
       "rules": [
         "Musical instruments are subject to the same size and weight restrictions as other cabin baggage.",
@@ -3322,10 +3325,10 @@
         "label": "lufthansa.com › Special baggage › Musical instruments",
         "url": "https://www.lufthansa.com/ca/en/special-baggage"
       },
-      "checked": "2026-11-21",
+      "checked": "2026-12-16",
       "changed": "2026-11-21",
       "rules": [
-        "Since 1 March 2026, a small instrument travels free in the cabin if the packed case measures no more than 125 cm in total (length + width + depth) and weighs up to 8 kg.",
+        "A small instrument travels free in the cabin if the packed case measures no more than 125 cm in total (length + width + depth) and weighs up to 8 kg.",
         "The rule covers the Lufthansa Group, including SWISS, Austrian, Brussels Airlines and Eurowings.",
         "The instrument replaces your carry-on bag (55 × 40 × 23 cm); a personal item up to 40 × 30 × 15 cm is still allowed.",
         "Larger instruments need an extra seat booked through the Service Centre: up to 155 × 42 × 25 cm standing, or 110 × 42 × 50 cm strapped to the seat, 75 kg maximum.",
@@ -3764,7 +3767,7 @@
       "checked": "2026-12-08",
       "changed": "2026-12-08",
       "rules": [
-        "A small instrument comes on board if its height, width and depth add up to no more than 142 cm (for example 85 + 34 + 23 cm), it weighs 7 kg or less and it fits in the overhead locker. It counts as part of your carry-on allowance.",
+        "A small instrument comes on board if it is no more than 142 cm in total, adding height, width and depth (for example 85 + 34 + 23 cm), it weighs 7 kg or less and it fits in the overhead locker. It counts as part of your carry-on allowance.",
         "On QantasLink Dash 8 aircraft the limit is 105 cm in total (for example 48 + 34 + 23 cm).",
         "Qantas says small instruments like violins usually fit within the allowance, but larger ones like guitars do not.",
         "A bulky item such as a cello can be carried on a purchased extra seat on most Qantas flights, but not on Dash 8 or E190 services.",
@@ -3775,11 +3778,11 @@
       "verdicts": {
         "violin": {
           "kind": "ok",
-          "text": "Qantas says violins usually fit: up to 142 cm adding height, width and depth, and 7 kg, as part of your carry-on allowance. On a Dash 8 the total is 105 cm, which a violin case exceeds."
+          "text": "Qantas says violins usually fit: up to 142 cm in total, adding height, width and depth, and 7 kg, as part of your carry-on allowance. On a Dash 8 the total is 105 cm, which a violin case exceeds."
         },
         "viola": {
           "kind": "size",
-          "text": "The limit is 142 cm adding height, width and depth, and 7 kg, as part of your carry-on allowance. Most viola cases are within that total, so measure yours. On a Dash 8 the total is 105 cm."
+          "text": "The limit is 142 cm in total, adding height, width and depth, and 7 kg, as part of your carry-on allowance. Most viola cases are within that total, so measure yours. On a Dash 8 the total is 105 cm."
         },
         "guitar": {
           "kind": "size",
@@ -3791,7 +3794,7 @@
         },
         "wind": {
           "kind": "ok",
-          "text": "Within 142 cm adding height, width and depth, and 7 kg, it comes on board as part of your carry-on allowance."
+          "text": "Within 142 cm in total, adding height, width and depth, and 7 kg, it comes on board as part of your carry-on allowance."
         }
       }
     },
@@ -4245,7 +4248,7 @@
       "checked": "2026-12-04",
       "changed": "2026-12-04",
       "rules": [
-        "TAAG's Baggage Policy document, dated October 2024 and linked from its luggage page, says an instrument in the cabin must weigh up to 8 kg, measure up to 56 × 40 × 25 cm and travel in the overhead compartment.",
+        "TAAG's Baggage Policy document says an instrument in the cabin must weigh up to 8 kg, measure up to 56 × 40 × 25 cm and travel in the overhead compartment.",
         "The document says the instrument can replace the personal item or cabin bag, and also that an instrument in the cabin is charged: 20 to 80 USD per direction depending on the route.",
         "One instrument per passenger is allowed in the cabin.",
         "Over those measures, the document says an extra seat must be purchased to keep the instrument in the cabin.",
@@ -4418,12 +4421,13 @@
         "label": "turkishairlines.com › Musical instruments",
         "url": "https://www.turkishairlines.com/en-int/any-questions/musical-instruments"
       },
-      "checked": "2026-11-10",
-      "changed": "2026-11-10",
+      "checked": "2026-12-16",
+      "changed": "2026-12-16",
       "rules": [
         "An instrument travels as cabin baggage up to 8 kg if the case totals no more than 118 cm (width + length + height).",
         "Larger instruments can have a seat (CBBG ticket), reserved at least 48 hours ahead: up to 75 kg and 140 × 42 × 25 cm.",
-        "Cellos and similar instruments have special rules on some international routes.",
+        "That seat costs the fare of your class on the day you ask for it.",
+        "Special provisions apply to cellos and similar instruments on Turkish Airlines flights to, from or through Türkiye on international trips. The page does not say what they are, so ask when you book.",
         "Double basses and other large instruments travel in the hold in a hard case."
       ],
       "verdicts": {
@@ -4482,7 +4486,7 @@
         },
         "guitar": {
           "kind": "space",
-          "text": "Same federal protection, and guitars are named in the rule. Bin space at boarding is what decides it."
+          "text": "Protected by the federal rule, which names guitars. Bin space when you board decides it, so board early."
         },
         "cello": {
           "kind": "seat",
@@ -4602,7 +4606,7 @@
         "You can bring at most two instruments on board, with a seat booked for each. It must be a window seat, not in an emergency exit row.",
         "On the seat the instrument can weigh up to 75 kg, and its centre of mass should be no more than 30 cm above the seat cushion.",
         "The largest instrument that fits in a seat is a cello. A height adjustment spike must be removed first.",
-        "From 23 March 2026, hand baggage over the allowance may be charged £65 and placed in the hold."
+        "Hand baggage over the allowance may be charged £65 and placed in the hold."
       ],
       "verdicts": {
         "violin": {
