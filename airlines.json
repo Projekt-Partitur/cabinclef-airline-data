@@ -6,7 +6,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "CabinClef (https://cabinclef.com), CC BY 4.0",
   "schemaVersion": 2,
-  "lastChecked": "2026-12-16",
+  "lastChecked": "2026-12-17",
   "regions": [
     {
       "id": "na",
@@ -3152,9 +3152,10 @@
         "label": "koreanair.com › Baggage › Special baggage",
         "url": "https://www.koreanair.com/contents/plan-your-travel/baggage/special-baggage?hl=en"
       },
-      "checked": "2026-11-10",
-      "changed": "2026-11-10",
+      "checked": "2026-12-17",
+      "changed": "2026-12-17",
       "rules": [
+        "Since 17 December 2026 Asiana Airlines flights are Korean Air flights, so this policy covers them too.",
         "Instruments with total dimensions (length + width + height) of 115 cm or less, such as violins, may be brought on board free of charge, in the bin or under the seat.",
         "Over 115 cm, such as a cello, you must book a seat for it through the Service Center.",
         "Korean Air recommends the cabin or a purchased seat over checking, because of the risk of damage.",
