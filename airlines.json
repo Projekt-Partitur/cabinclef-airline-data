@@ -6,7 +6,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "CabinClef (https://cabinclef.com), CC BY 4.0",
   "schemaVersion": 2,
-  "lastChecked": "2026-12-17",
+  "lastChecked": "2026-12-20",
   "regions": [
     {
       "id": "na",
@@ -468,7 +468,7 @@
         "label": "airchina.us › Carry-on baggage › Extra seat baggage",
         "url": "https://www.airchina.us/US/GB/info/carry-on-baggage/Seat-baggage.html"
       },
-      "checked": "2026-12-02",
+      "checked": "2026-12-20",
       "changed": "2026-12-02",
       "rules": [
         "Carry-on in Economy and Premium Economy is one piece of up to 55 × 40 × 20 cm and 5 kg, plus a personal item under the seat. First and Business: two pieces of 8 kg each.",
@@ -735,7 +735,7 @@
         "label": "airnewzealand.com › Travel info › Baggage › Special baggage › Musical instruments",
         "url": "https://www.airnewzealand.com/en-nz/travel-info/baggage"
       },
-      "checked": "2026-12-02",
+      "checked": "2026-12-20",
       "changed": "2026-12-02",
       "rules": [
         "A small instrument up to 100 cm long and under 7 kg can be carried on board as a standard carry-on item.",
