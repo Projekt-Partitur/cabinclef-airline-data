@@ -6,7 +6,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "CabinClef (https://cabinclef.com), CC BY 4.0",
   "schemaVersion": 2,
-  "lastChecked": "2026-12-20",
+  "lastChecked": "2026-12-22",
   "regions": [
     {
       "id": "na",
@@ -735,7 +735,7 @@
         "label": "airnewzealand.com › Travel info › Baggage › Special baggage › Musical instruments",
         "url": "https://www.airnewzealand.com/en-nz/travel-info/baggage"
       },
-      "checked": "2026-12-20",
+      "checked": "2026-12-22",
       "changed": "2026-12-02",
       "rules": [
         "A small instrument up to 100 cm long and under 7 kg can be carried on board as a standard carry-on item.",
@@ -823,7 +823,7 @@
         "label": "support.airasia.com › Can I bring musical instruments on board? (dated 6 Nov 2023)",
         "url": "https://support.airasia.com/s/article/Can-I-bring-musical-instruments-on-board-en?language=en_GB"
       },
-      "checked": "2026-11-12",
+      "checked": "2026-12-22",
       "changed": "2026-11-12",
       "rules": [
         "An instrument comes on board at no extra cost if it fits the cabin baggage size of 56 × 36 × 23 cm and weighs no more than 7 kg.",
@@ -867,7 +867,7 @@
         "label": "airbaltic.com › Baggage › Special baggage",
         "url": "https://www.airbaltic.com/en/baggage/special-baggage"
       },
-      "checked": "2026-12-02",
+      "checked": "2026-12-22",
       "changed": "2026-12-02",
       "rules": [
         "An instrument within the cabin bag size of 55 × 40 × 23 cm travels as your cabin bag, within the 8 kg total. Economy MINI includes only a personal item.",
@@ -954,7 +954,7 @@
         "label": "alaskaair.com › Special baggage › Musical instruments",
         "url": "https://www.alaskaair.com/content/travel-info/baggage/special-baggage/traveling-with-musical-instruments"
       },
-      "checked": "2026-11-21",
+      "checked": "2026-12-22",
       "changed": "2026-11-21",
       "rules": [
         "A small instrument counts as your one carry-on bag and may exceed the normal carry-on dimensions if it fits safely in a cabin stowage compartment.",
@@ -1612,7 +1612,7 @@
         "label": "china-airlines.com › Baggage › Special Baggage › Musical Instruments",
         "url": "https://www.china-airlines.com/tw/en/prepare-for-the-fly/information/baggage/special-baggage?tab=musicalinstruments"
       },
-      "checked": "2026-12-02",
+      "checked": "2026-12-22",
       "changed": "2026-12-02",
       "rules": [
         "A small instrument such as a flute or violin comes on board as part of your hand baggage allowance if it is no more than 100 × 36 × 23 cm and 7 kg including the case.",
@@ -4110,7 +4110,7 @@
         "label": "support.southwest.com › Traveling with a musical instrument",
         "url": "https://support.southwest.com/helpcenter/article/traveling-with-a-musical-instrument"
       },
-      "checked": "2026-11-10",
+      "checked": "2026-12-22",
       "changed": "2026-11-10",
       "rules": [
         "An instrument within the carry-on limit of 24 × 16 × 10 in travels as a carry-on if space is available.",
@@ -4730,7 +4730,7 @@
         "label": "help.vueling.com › Special luggage",
         "url": "https://help.vueling.com/hc/en-gb/articles/19798811975569-Special-Luggage"
       },
-      "checked": "2026-11-21",
+      "checked": "2026-12-21",
       "changed": "2026-11-12",
       "rules": [
         "You can book an extra seat, by phoning Customer Services, so the instrument travels with you on board. It is next to your own seat and not at an emergency exit.",
@@ -4817,7 +4817,7 @@
         "label": "wizzair.com › Help centre › Special baggage",
         "url": "https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/special-baggage"
       },
-      "checked": "2026-11-12",
+      "checked": "2026-12-21",
       "changed": "2026-11-12",
       "rules": [
         "Carrying an instrument on board requires WIZZ Priority. It replaces your trolley bag and is your only cabin item.",
