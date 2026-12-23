@@ -6,7 +6,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "CabinClef (https://cabinclef.com), CC BY 4.0",
   "schemaVersion": 2,
-  "lastChecked": "2026-12-22",
+  "lastChecked": "2026-12-23",
   "regions": [
     {
       "id": "na",
@@ -1969,10 +1969,11 @@
         "label": "egyptair.com › Fly › Baggage › Musical Instruments",
         "url": "https://www.egyptair.com/en/fly/baggage/Pages/Musical-Instruments.aspx"
       },
-      "checked": "2026-12-02",
-      "changed": "2026-12-02",
+      "checked": "2026-12-22",
+      "changed": "2026-12-22",
       "rules": [
         "A small instrument such as a violin, viola, flute, clarinet, trumpet or small guitar travels in the cabin if it is within the carry-on limit including its hard case: 8 kg and 118 cm in total.",
+        "On flights departing from South Africa the carry-on limit is 7 kg per piece and 115 cm in total.",
         "Instruments in soft cases are not accepted.",
         "An Economy passenger carrying an instrument in the cabin is not entitled to another carry-on bag, only a personal item such as a handbag or laptop.",
         "A larger instrument such as a cello or guitar can travel on an extra seat, booked and paid for at least 24 hours before the flight. EgyptAir does not say how to book it or give a size limit.",
@@ -1983,15 +1984,15 @@
       "verdicts": {
         "violin": {
           "kind": "size",
-          "text": "EgyptAir names violins as cabin instruments within 118 cm in total and 8 kg, hard case included. Many violin cases come in at about that, so measure yours. It takes the place of your carry-on bag."
+          "text": "EgyptAir names violins as cabin instruments within 118 cm in total and 8 kg, hard case included. Many violin cases come in at about that, so measure yours. It takes the place of your carry-on bag. On flights departing from South Africa a lower regional cabin limit applies, 7 kg and 115 cm in total."
         },
         "viola": {
           "kind": "size",
-          "text": "EgyptAir names violas as cabin instruments within 118 cm in total and 8 kg, hard case included. Many viola cases are over, so measure yours."
+          "text": "EgyptAir names violas as cabin instruments within 118 cm in total and 8 kg, hard case included. Many viola cases are over, so measure yours. On flights departing from South Africa a lower regional cabin limit applies, 7 kg and 115 cm in total."
         },
         "guitar": {
           "kind": "seat",
-          "text": "Only a small guitar within 118 cm in total fits the cabin limit. For a full-size one, book and pay for an extra seat at least 24 hours before the flight."
+          "text": "Only a small guitar within 118 cm in total fits the cabin limit. On flights departing from South Africa a lower regional cabin limit applies, 7 kg and 115 cm in total. For a full-size one, book and pay for an extra seat at least 24 hours before the flight."
         },
         "cello": {
           "kind": "seat",
@@ -1999,7 +2000,7 @@
         },
         "wind": {
           "kind": "ok",
-          "text": "EgyptAir names flutes, clarinets and trumpets as cabin instruments within 118 cm in total and 8 kg, in a hard case."
+          "text": "EgyptAir names flutes, clarinets and trumpets as cabin instruments within 118 cm in total and 8 kg, in a hard case. On flights departing from South Africa a lower regional cabin limit applies, 7 kg and 115 cm in total."
         }
       }
     },
@@ -2100,7 +2101,7 @@
         "label": "ethiopianairlines.com › Baggage Information › Special Baggage › Musical Instruments",
         "url": "https://www.ethiopianairlines.com/us/information/baggage-information/special-baggage"
       },
-      "checked": "2026-12-02",
+      "checked": "2026-12-23",
       "changed": "2026-12-02",
       "rules": [
         "A musical instrument is permitted as carry-on baggage if it, in its case, does not exceed 55 × 40 × 23 cm.",
@@ -2272,25 +2273,26 @@
       "lowCost": false,
       "sellsInstrumentSeat": "Yes",
       "source": {
-        "label": "finnair.com › FAQ › Musical instrument on board",
-        "url": "https://www.finnair.com/en/frequently-asked-questions/baggage/can-i-take-a-musical-instrument-on-board-the-aircraft--1889974"
+        "label": "finnair.com › Baggage › Special baggage › Musical instruments",
+        "url": "https://www.finnair.com/en/baggage-on-finnair-flights/special-baggage"
       },
-      "checked": "2026-12-10",
-      "changed": "2026-11-12",
+      "checked": "2026-12-22",
+      "changed": "2026-12-22",
       "rules": [
         "An instrument in a hard case up to 125 cm in total (width + length + height) travels as carry-on if it fits the bin or under the seat.",
+        "The instrument and your small bag may weigh up to 8 kg together in Economy and Premium Economy, or 12 kg in Business.",
         "You may bring only a small bag (40 × 30 × 15 cm) with it.",
         "Superlight tickets include only a small bag, so buy a carry-on bag to bring an instrument.",
-        "Over 125 cm needs an extra seat, booked by chat or phone, not online."
+        "Over 125 cm or over that weight needs an extra seat, booked by chat or phone, not online."
       ],
       "verdicts": {
         "violin": {
           "kind": "size",
-          "text": "Fine in a hard case up to 125 cm in total, which most violin cases are. Not on a Superlight ticket without a paid carry-on."
+          "text": "Fine in a hard case up to 125 cm in total, which most violin cases are. With your small bag it may weigh up to 8 kg, or 12 kg in Business. Not on a Superlight ticket without a paid carry-on."
         },
         "viola": {
           "kind": "size",
-          "text": "The limit is 125 cm in total in a hard case. Many viola cases are over, so measure yours. Not on a Superlight ticket without a paid carry-on."
+          "text": "The limit is 125 cm in total in a hard case. Many viola cases are over, so measure yours. With your small bag it may weigh up to 8 kg, or 12 kg in Business. Not on a Superlight ticket without a paid carry-on."
         },
         "guitar": {
           "kind": "seat",
@@ -2302,7 +2304,7 @@
         },
         "wind": {
           "kind": "ok",
-          "text": "Within 125 cm in total, in a hard case, it is your carry-on."
+          "text": "Within 125 cm in total, in a hard case, it is your carry-on. With your small bag it may weigh up to 8 kg, or 12 kg in Business."
         }
       }
     },
