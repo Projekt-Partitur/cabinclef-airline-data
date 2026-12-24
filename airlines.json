@@ -6,7 +6,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "CabinClef (https://cabinclef.com), CC BY 4.0",
   "schemaVersion": 2,
-  "lastChecked": "2026-12-23",
+  "lastChecked": "2026-12-24",
   "regions": [
     {
       "id": "na",
@@ -2628,7 +2628,7 @@
         "label": "hkexpress.com › Help & Support › Baggage › How should I check in a musical instrument?",
         "url": "https://www.hkexpress.com/en-hk/help-and-support/baggage"
       },
-      "checked": "2026-12-02",
+      "checked": "2026-12-24",
       "changed": "2026-12-02",
       "rules": [
         "An instrument is treated as standard baggage: as carry-on it must meet the cabin baggage size of 56 × 36 × 23 cm.",
@@ -2672,7 +2672,7 @@
         "label": "hongkongairlines.com › Baggage information › Musical instruments",
         "url": "https://www.hongkongairlines.com/en_HK/fly-with-us/baggage/musicalinstrument"
       },
-      "checked": "2026-12-02",
+      "checked": "2026-12-24",
       "changed": "2026-12-02",
       "rules": [
         "A small instrument such as a flute or violin comes on board as part of your cabin baggage allowance if it is no more than 76 × 25 × 13 cm and 7 kg including the case.",
