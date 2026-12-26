@@ -6,7 +6,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "CabinClef (https://cabinclef.com), CC BY 4.0",
   "schemaVersion": 2,
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-26",
   "regions": [
     {
       "id": "na",
@@ -3854,7 +3854,7 @@
         "label": "rj.com › Baggage information › Checked luggage › Musical Instruments",
         "url": "https://www.rj.com/en/info-and-tips/baggage-information/checked-luggage"
       },
-      "checked": "2026-12-02",
+      "checked": "2026-12-26",
       "changed": "2026-12-02",
       "rules": [
         "A small instrument may be carried on board if it meets the carry-on size and fits in the overhead bin or under the seat. It counts as your one carry-on bag, and a personal item is allowed in addition.",
@@ -4067,7 +4067,7 @@
         "label": "flysaa.com › Baggage › Special Baggage › Musical Instruments",
         "url": "https://www.flysaa.com/manage-fly/baggage/checked-baggage/special-baggage"
       },
-      "checked": "2026-12-02",
+      "checked": "2026-12-26",
       "changed": "2026-12-02",
       "rules": [
         "An instrument within the hand baggage limits counts as one item of hand baggage: no more than 115 cm in total including its case, and 8 kg.",
@@ -4157,7 +4157,7 @@
         "label": "starlux-airlines.com › Baggage Information › Special Baggage › Musical Instruments",
         "url": "https://www.starlux-airlines.com/en-TH/check-in-fly/baggage-information/special-baggage/musical-instruments"
       },
-      "checked": "2026-12-02",
+      "checked": "2026-12-26",
       "changed": "2026-12-02",
       "rules": [
         "One small musical instrument per passenger comes on board as carry-on baggage, accepted as a free special item.",
