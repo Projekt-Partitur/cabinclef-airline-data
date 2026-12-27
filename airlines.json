@@ -6,7 +6,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "CabinClef (https://cabinclef.com), CC BY 4.0",
   "schemaVersion": 2,
-  "lastChecked": "2026-12-26",
+  "lastChecked": "2026-12-27",
   "regions": [
     {
       "id": "na",
@@ -4335,7 +4335,7 @@
         "label": "thaiairways.com › Baggage › Special Baggage",
         "url": "https://www.thaiairways.com/en-th/content/baggage/special-baggage/"
       },
-      "checked": "2026-12-02",
+      "checked": "2026-12-27",
       "changed": "2026-12-02",
       "rules": [
         "Carry-on is one piece of up to 56 × 45 × 25 cm and 7 kg in every class, plus a small personal item.",
@@ -4512,7 +4512,7 @@
         "label": "vietjetair.com › Regulations & Policies › Baggage service (effective 10 Oct 2023)",
         "url": "https://www.vietjetair.com/en/pages/regulations-policies-1791345381865/baggage-service-1608369253127"
       },
-      "checked": "2026-12-02",
+      "checked": "2026-12-27",
       "changed": "2026-12-02",
       "rules": [
         "Carry-on is one main item of up to 56 × 36 × 23 cm and a small personal item, 7 kg in total on Eco fares. Higher fares allow 10 to 18 kg.",
@@ -4555,7 +4555,7 @@
         "label": "vietnamairlines.com › Baggage › Special baggage › Cabin baggage",
         "url": "https://www.vietnamairlines.com/us/en/travel-information/baggage/special-baggage/cabin-baggage"
       },
-      "checked": "2026-12-02",
+      "checked": "2026-12-27",
       "changed": "2026-12-02",
       "rules": [
         "Hand baggage in Economy is one piece of up to 56 × 36 × 23 cm and 10 kg, plus one accessory. Business has two pieces.",
@@ -4599,7 +4599,7 @@
         "label": "virginatlantic.com › Help centre › Can I take a musical instrument as hand baggage? (3 June 2026)",
         "url": "https://www.virginatlantic.com/help/articles/can-i-take-a-musical-instrument-as-hand-baggage----3d85f1ec-a8a5-47c0-968d-a0bd1e567d90"
       },
-      "checked": "2026-12-02",
+      "checked": "2026-12-27",
       "changed": "2026-12-02",
       "rules": [
         "An instrument comes on board as part of your hand baggage allowance if you can place it in the overhead storage unaided.",
