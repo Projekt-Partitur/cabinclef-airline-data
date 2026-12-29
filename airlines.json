@@ -6,7 +6,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "CabinClef (https://cabinclef.com), CC BY 4.0",
   "schemaVersion": 2,
-  "lastChecked": "2026-12-27",
+  "lastChecked": "2026-12-29",
   "regions": [
     {
       "id": "na",
@@ -1082,7 +1082,7 @@
         "label": "flyasky.com › Plan › Essentials › Luggage",
         "url": "https://www.flyasky.com/tg/en/plan/essentials/luggage"
       },
-      "checked": "2026-12-04",
+      "checked": "2026-12-28",
       "changed": "2026-12-04",
       "rules": [
         "Carry-on luggage is 7 kg in Economy and 10 kg in Business. ASKY's luggage page gives no carry-on dimensions.",
@@ -1259,7 +1259,7 @@
         "label": "bangkokair.com › Our Services › Special Assistance › Reserve Extra Seats",
         "url": "https://www.bangkokair.com/reserve-extra-seats"
       },
-      "checked": "2026-12-04",
+      "checked": "2026-12-29",
       "changed": "2026-12-04",
       "rules": [
         "Cabin baggage is one item of up to 56 × 36 × 23 cm and 7 kg on Airbus aircraft, or 50 × 36 × 23 cm on ATR 72 aircraft.",
@@ -1436,7 +1436,7 @@
         "label": "air.bg › Services › Carriage of musical instruments",
         "url": "https://air.bg/en/musical-instruments"
       },
-      "checked": "2026-12-04",
+      "checked": "2026-12-29",
       "changed": "2026-12-04",
       "rules": [
         "On flights operated by Bulgaria Air, all musical instruments are transported in the cabin on a separate seat next to the passenger, secured with seat belts.",
@@ -1747,7 +1747,7 @@
         "label": "flycorsair.com › Luggage › Special luggage › Musical instruments",
         "url": "https://www.flycorsair.com/en/information/luggage/special-luggage"
       },
-      "checked": "2026-12-04",
+      "checked": "2026-12-29",
       "changed": "2026-12-04",
       "rules": [
         "In the cabin, an instrument's dimensions must not exceed 115 cm, and it replaces the cabin bag included with your ticket.",
