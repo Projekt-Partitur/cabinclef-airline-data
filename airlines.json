@@ -6,7 +6,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "CabinClef (https://cabinclef.com), CC BY 4.0",
   "schemaVersion": 2,
-  "lastChecked": "2026-12-29",
+  "lastChecked": "2026-12-30",
   "regions": [
     {
       "id": "na",
@@ -1792,7 +1792,7 @@
         "label": "croatiaairlines.com › Baggage › Special baggage and sports gear",
         "url": "https://www.croatiaairlines.com/Baggage/Special-baggage"
       },
-      "checked": "2026-12-04",
+      "checked": "2026-12-30",
       "changed": "2026-12-04",
       "rules": [
         "Hand baggage in Economy is one bag of up to 55 × 40 × 23 cm and 8 kg; a handbag of up to 40 × 30 × 10 cm and 4 kg is also allowed.",
@@ -2584,7 +2584,7 @@
         "label": "hawaiianairlines.com › Baggage › Special baggage › Musical instruments",
         "url": "https://www.hawaiianairlines.com/content/travel-info/baggage/special-baggage/traveling-with-musical-instruments"
       },
-      "checked": "2026-12-04",
+      "checked": "2026-12-30",
       "changed": "2026-12-04",
       "rules": [
         "Hawaiian Airlines flights carry Alaska's AS code and follow one policy shared with Alaska.",
@@ -3372,7 +3372,7 @@
         "label": "luxair.lu › Information › Special equipment › Musical instrument",
         "url": "https://www.luxair.lu/en/information/special-equipment"
       },
-      "checked": "2026-12-04",
+      "checked": "2026-12-30",
       "changed": "2026-12-04",
       "rules": [
         "A musical instrument is accepted as standard cabin luggage if its case is within 110 × 40 × 23 cm and 8 kg.",
