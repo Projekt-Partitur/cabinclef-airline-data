@@ -6,7 +6,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "CabinClef (https://cabinclef.com), CC BY 4.0",
   "schemaVersion": 2,
-  "lastChecked": "2026-12-30",
+  "lastChecked": "2026-12-31",
   "regions": [
     {
       "id": "na",
@@ -512,7 +512,7 @@
         "label": "airdolomiti.eu › Baggage › Special baggage › Musical instruments",
         "url": "https://www.airdolomiti.eu/baggage/special-baggage"
       },
-      "checked": "2026-12-08",
+      "checked": "2026-12-31",
       "changed": "2026-12-08",
       "rules": [
         "A small instrument, such as a violin, travels free in the cabin instead of a piece of hand luggage if its length, width and height total no more than 125 cm and it weighs up to 8 kg.",
