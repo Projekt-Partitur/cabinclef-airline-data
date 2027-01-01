@@ -6,7 +6,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "CabinClef (https://cabinclef.com), CC BY 4.0",
   "schemaVersion": 2,
-  "lastChecked": "2026-12-31",
+  "lastChecked": "2027-01-01",
   "regions": [
     {
       "id": "na",
@@ -3548,7 +3548,7 @@
         "label": "omanair.com › Baggage Policy › Special Baggage Guidelines",
         "url": "https://www.omanair.com/en/special-baggage-guidelines"
       },
-      "checked": "2026-12-08",
+      "checked": "2027-01-01",
       "changed": "2026-12-08",
       "rules": [
         "A small instrument of no more than 7 kg and 115 cm may be carried in the cabin as an alternative to your hand luggage, if it also does not exceed the hand luggage size and weight. Oman Air does not say whether 115 cm is the length or all sides together.",
@@ -4292,7 +4292,7 @@
         "label": "flytap.com › Baggage › Musical instruments",
         "url": "https://www.flytap.com/en-us/information/baggage/musical-instruments"
       },
-      "checked": "2026-12-08",
+      "checked": "2027-01-01",
       "changed": "2026-12-08",
       "rules": [
         "An instrument travels free as hand baggage only within 55 × 40 × 25 cm and 10 kg.",
